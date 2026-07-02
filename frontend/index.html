@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication System</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+
+    <div class="left-panel">
+
+        <div class="content login-content">
+
+            <h1>Hello, Welcome!</h1>
+
+            <p>
+                Don't have an account?
+            </p>
+
+            <button id="showLogin">
+                Register
+            </button>
+
+        </div>
+
+        <div class="content register-content">
+
+            <h1>Welcome Back!</h1>
+
+            <p>
+                Already have an account?
+            </p>
+
+            <button id="showRegister">
+                Login
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="right-panel">
+
+        <!-- LOGIN -->
+
+        <form id="loginForm" class="form login-form">
+
+            <h2>Login</h2>
+
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input
+                    id="loginEmail"
+                    type="email"
+                    placeholder="Email"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                    id="loginPassword"
+                    type="password"
+                    placeholder="Password"
+                    required>
+
+                <span class="toggle-password" data-target="loginPassword">
+                    <i class="fa-solid fa-eye"></i>
+                </span>
+            </div>
+
+            <button type="submit">
+                Login
+            </button>
+
+        </form>
+
+        <!-- REGISTER -->
+
+        <form id="registerForm" class="form register-form">
+
+            <h2>Create Account</h2>
+
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input
+                    id="registerName"
+                    type="text"
+                    placeholder="Full Name"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input
+                    id="registerEmail"
+                    type="email"
+                    placeholder="Email"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                    id="registerPassword"
+                    type="password"
+                    placeholder="Password"
+                    required>
+                
+                <span class="toggle-password" data-target="registerPassword">
+                    <i class="fa-solid fa-eye"></i>
+                </span>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input
+                    id="confirmPassword"
+                    type="password"
+                    placeholder="Confirm Password"
+                    required>
+
+                <span class="toggle-password" data-target="confirmPassword">
+                    <i class="fa-solid fa-eye"></i>
+                </span>
+            </div>
+
+            <button type="submit">
+                Register
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<div id="toast"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
